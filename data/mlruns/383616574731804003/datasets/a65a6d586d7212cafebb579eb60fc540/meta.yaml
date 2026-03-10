@@ -1,0 +1,11 @@
+digest: 40b7f2d2
+name: dataset
+profile: '{"features_shape": [8982, 1500], "features_size": 13473000, "features_nbytes":
+  107784000, "targets_shape": [8982, 46], "targets_size": 413172, "targets_nbytes":
+  3305376}'
+schema: '{"mlflow_tensorspec": {"features": "[{\"type\": \"tensor\", \"tensor-spec\":
+  {\"dtype\": \"float64\", \"shape\": [-1, 1500]}}]", "targets": "[{\"type\": \"tensor\",
+  \"tensor-spec\": {\"dtype\": \"float64\", \"shape\": [-1, 46]}}]"}}'
+source: '{"tags": {"mlflow.user": "Friedrich", "mlflow.source.name": "keras_reuters_mlp.py",
+  "mlflow.source.type": "LOCAL", "mlflow.source.git.commit": "0a272f99d15a058474a3b9a6a24ead03d4b218e1"}}'
+source_type: code

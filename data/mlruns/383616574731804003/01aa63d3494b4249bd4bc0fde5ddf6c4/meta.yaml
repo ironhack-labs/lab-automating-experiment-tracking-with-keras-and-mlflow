@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Ironhack/04%20Python/Week%2038%20AWS/Sessions/lab-automating-experiment-tracking-with-keras-and-mlflow/data/mlruns/383616574731804003/01aa63d3494b4249bd4bc0fde5ddf6c4/artifacts
+end_time: 1773135964418
+entry_point_name: ''
+experiment_id: '383616574731804003'
+lifecycle_stage: active
+run_id: 01aa63d3494b4249bd4bc0fde5ddf6c4
+run_name: big-fawn-807
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1773135942663
+status: 3
+tags: []
+user_id: Friedrich

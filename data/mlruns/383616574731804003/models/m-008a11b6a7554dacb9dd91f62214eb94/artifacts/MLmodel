@@ -1,0 +1,29 @@
+artifact_path: file:///C:/Ironhack/04%20Python/Week%2038%20AWS/Sessions/lab-automating-experiment-tracking-with-keras-and-mlflow/data/mlruns/383616574731804003/models/m-008a11b6a7554dacb9dd91f62214eb94/artifacts
+flavors:
+  python_function:
+    data: data
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.tensorflow
+    python_version: 3.9.13
+  tensorflow:
+    code: null
+    data: data
+    keras_version: 2.20.0
+    model_type: keras
+    save_format: tf
+is_signature_from_type_hint: false
+mlflow_version: 3.1.4
+model_id: m-008a11b6a7554dacb9dd91f62214eb94
+model_size_bytes: 9532237
+model_uuid: m-008a11b6a7554dacb9dd91f62214eb94
+prompts: null
+run_id: 3b2ad1cc48d54743947c232d793702a6
+signature:
+  inputs: '[{"type": "tensor", "tensor-spec": {"dtype": "float64", "shape": [-1, 1500]}}]'
+  outputs: '[{"type": "tensor", "tensor-spec": {"dtype": "float32", "shape": [-1,
+    46]}}]'
+  params: null
+type_hint_from_example: false
+utc_time_created: '2026-03-10 09:44:49.504556'
