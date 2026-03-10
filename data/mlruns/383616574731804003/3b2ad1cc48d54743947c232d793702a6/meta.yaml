@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Ironhack/04%20Python/Week%2038%20AWS/Sessions/lab-automating-experiment-tracking-with-keras-and-mlflow/data/mlruns/383616574731804003/3b2ad1cc48d54743947c232d793702a6/artifacts
+end_time: 1773135896688
+entry_point_name: ''
+experiment_id: '383616574731804003'
+lifecycle_stage: active
+run_id: 3b2ad1cc48d54743947c232d793702a6
+run_name: mysterious-lark-702
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1773135873970
+status: 3
+tags: []
+user_id: Friedrich

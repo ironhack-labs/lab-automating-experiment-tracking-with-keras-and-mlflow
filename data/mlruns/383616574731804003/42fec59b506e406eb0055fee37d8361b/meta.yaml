@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Ironhack/04%20Python/Week%2038%20AWS/Sessions/lab-automating-experiment-tracking-with-keras-and-mlflow/data/mlruns/383616574731804003/42fec59b506e406eb0055fee37d8361b/artifacts
+end_time: 1773135831535
+entry_point_name: ''
+experiment_id: '383616574731804003'
+lifecycle_stage: active
+run_id: 42fec59b506e406eb0055fee37d8361b
+run_name: judicious-shrike-306
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1773135814441
+status: 3
+tags: []
+user_id: Friedrich

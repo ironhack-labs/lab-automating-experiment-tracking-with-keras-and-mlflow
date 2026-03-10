@@ -1,0 +1,6 @@
+artifact_location: file:///C:/Ironhack/04%20Python/Week%2038%20AWS/Sessions/lab-automating-experiment-tracking-with-keras-and-mlflow/data/mlruns/383616574731804003
+creation_time: 1773135814244
+experiment_id: '383616574731804003'
+last_update_time: 1773135814244
+lifecycle_stage: active
+name: reuters_mlp
